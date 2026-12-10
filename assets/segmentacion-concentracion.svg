@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" role="img" aria-labelledby="title description">
+  <title id="title">Concentración del valor de compra</title>
+  <desc id="description">En este caso de estudio, el segmento estratégico representó el 16,4 por ciento de los clientes y el 64,4 por ciento del valor de compra. Las barras usan la misma escala, de cero a cien por ciento.</desc>
+  <rect x="1" y="1" width="718" height="310" rx="15" fill="#0d1b2b" stroke="#284660" stroke-width="2"/>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+    <text x="36" y="42" font-size="15" font-weight="700" letter-spacing="1.7" fill="#72e4d2">SEGMENTACIÓN MINORISTA</text>
+    <text x="36" y="81" font-size="29" font-weight="700" fill="#f1f8ff">¿Dónde se concentra la compra?</text>
+    <text x="36" y="129" font-size="20" fill="#c4d6e9">Clientes en el segmento</text>
+    <rect x="36" y="143" width="560" height="17" rx="8" fill="#263b51"/>
+    <rect x="36" y="143" width="91.84" height="17" rx="8" fill="#85b6ff"/>
+    <text x="684" y="159" text-anchor="end" font-size="22" font-weight="700" fill="#e9f2ff">16,4 %</text>
+    <text x="36" y="206" font-size="20" fill="#c4d6e9">Valor de compra del segmento</text>
+    <rect x="36" y="220" width="560" height="17" rx="8" fill="#263b51"/>
+    <rect x="36" y="220" width="360.64" height="17" rx="8" fill="#58dacc"/>
+    <text x="684" y="236" text-anchor="end" font-size="22" font-weight="700" fill="#e9f2ff">64,4 %</text>
+    <path d="M36 265H684" stroke="#284660"/>
+    <text x="36" y="289" font-size="15" fill="#a1bad2">Muestra: 4.327 clientes · Escala de 0 a 100 %</text>
+  </g>
+</svg>

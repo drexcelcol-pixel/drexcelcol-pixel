@@ -1,33 +1,32 @@
-# Daniel Rubio | Analítica aplicada y BI
+# Daniel Rubio · Dr. Excel&BI
 
-Soy ingeniero industrial y trabajo en inteligencia de negocios. También enseño Power BI y Excel. Me interesa que un análisis deje claro qué decisión ayuda a tomar y que otra persona pueda seguir los pasos para reproducirlo. Curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
+**Inteligencia de negocios · Automatización · Docencia en Power BI y Excel**
 
-## Proyecto destacado
+Soy ingeniero industrial, profesional de BI y consultor por proyectos. Trabajo con datos para entender por qué cambia un indicador, qué decisión vale la pena revisar y qué parte del proceso se puede automatizar. También enseño Power BI y Excel, y curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
 
-### Simulador de suscripción · Demo interactiva
+## En qué trabajo
 
-[**Abrir la demo**](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/)
+- **BI y reporting:** modelos de datos, DAX, tableros de indicadores y seguimiento financiero.
+- **Automatización:** formularios, aprobaciones y flujos con Power Apps, Power Automate y SharePoint.
+- **Analítica aplicada:** segmentación de clientes y pronósticos con Python. Me interesa que la elección del modelo tenga sentido para la decisión.
 
-Evalúa un negocio ficticio a partir de sus datos de nómina, tasa y eventos. Cambia los supuestos de costo y mira cómo se recalculan la prima, el índice combinado y el margen. Puedes comparar el caso con referencias ficticias, guardar versiones, filtrar el histórico por región, sector o escenario y exportarlo a CSV.
+## Proyectos seleccionados
 
-**Prueba rápida:** abre *Planta Aurora* y cambia el escenario de **Base** a **Estrés**. El índice combinado pasa de **94,0 % a 114,7 %**.
+### Simulador interactivo de suscripción
+Una demo con datos ficticios para probar escenarios, comparar el resultado financiero y guardar versiones. Prueba **Planta Aurora**: al pasar de Base a Estrés, el índice combinado sube de **94,0 % a 114,7 %**.
 
-*HTML, CSS y JavaScript. Datos y reglas ficticias. El historial se guarda en el navegador.*
-
-## Casos académicos
+[Probar la demo](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/) · [Leer la ficha](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/simulador-suscripcion.md)
 
 ### Segmentación de clientes minoristas
+En un caso académico con **4.327 clientes**, el **16,4 %** concentró el **64,4 % del valor de compra** de la muestra. Comparé dos y cuatro segmentos para decidir qué agrupación permitía proponer acciones comerciales más concretas.
 
-Comparé modelos K-means de dos y cuatro grupos con el conjunto de datos [Online Retail de UCI](https://archive.ics.uci.edu/dataset/352/online%2Bretail). En el modelo de cuatro segmentos, el 16,4 % de los clientes concentró el 64,4 % del valor de compra de la muestra. A partir de esa diferencia propuse acciones de fidelización, recompra y reactivación por segmento.
-
-*Python, Power Query y Power BI.*
+[Ver el gráfico y el método](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/segmentacion-clientes.md)
 
 ### Pronóstico de temperatura mensual en Bogotá
+Un modelo sencillo ganó si solo se miraba 2012. Al ampliar la evaluación a diez años, Holt–Winters redujo cerca de **25 %** el error absoluto medio frente a esa referencia.
 
-Comparé Holt–Winters con un pronóstico estacional sencillo. En 120 pronósticos mensuales por método, el error absoluto medio bajó de 0,5428 a 0,4071 °C. Si solo se mira 2012, la conclusión se invierte. El caso muestra por qué conviene evaluar más de un período.
+[Ver la comparación](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/pronostico-bogota.md)
 
-*Python, series de tiempo y validación temporal.*
+## Docencia y consultoría
 
-## Herramientas
-
-Power BI · DAX · Power Query · Excel · Python · Power Apps · Power Automate
+Con **Dr. Excel&BI** combino la práctica de BI con la enseñanza. En una capacitación, me gusta que quien usa el reporte entienda de dónde sale la cifra y pueda actualizarlo sin depender de mí. Trabajo por proyectos en tableros, automatización de reportes y formación en Power BI y Excel.
