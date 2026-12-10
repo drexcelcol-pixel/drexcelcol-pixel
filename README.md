@@ -1,32 +1,19 @@
-# Daniel Rubio · Dr. Excel&BI
+# Daniel Rubio | Dr. Excel&BI
 
-**Inteligencia de negocios · Automatización · Docencia en Power BI y Excel**
+Trabajo en inteligencia de negocios y doy clases de Power BI y Excel. En BI hago seguimiento a indicadores y reportes financieros. También automatizo tareas que se repiten, como aprobaciones y avisos. Con **Dr. Excel&BI** doy formación y apoyo proyectos de tableros y automatización.
 
-Soy ingeniero industrial, profesional de BI y consultor por proyectos. Trabajo con datos para entender por qué cambia un indicador, qué decisión vale la pena revisar y qué parte del proceso se puede automatizar. También enseño Power BI y Excel, y curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
+Cuando explico una medida, me gusta empezar por una pregunta: **¿qué está contando esa cifra?** Es más fácil entender el DAX después de tener eso claro.
 
-## En qué trabajo
+## Un ejemplo para probar en Power BI
 
-- **BI y reporting:** modelos de datos, DAX, tableros de indicadores y seguimiento financiero.
-- **Automatización:** formularios, aprobaciones y flujos con Power Apps, Power Automate y SharePoint.
-- **Analítica aplicada:** segmentación de clientes y pronósticos con Python. Me interesa que la elección del modelo tenga sentido para la decisión.
+Si en enero compran dos clientes y en febrero también, ¿por qué el total puede mostrar tres? Dejé un ejemplo con cinco filas para probarlo en una matriz. La respuesta depende de qué quieres contar: personas distintas en todo el período o la suma de los recuentos mensuales.
 
-## Proyectos seleccionados
+[Ver el ejercicio, descargar los datos y probar las medidas](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/recursos/power-bi/clientes-unicos.md)
 
-### Simulador interactivo de suscripción
-Una demo con datos ficticios para probar escenarios, comparar el resultado financiero y guardar versiones. Prueba **Planta Aurora**: al pasar de Base a Estrés, el índice combinado sube de **94,0 % a 114,7 %**.
+## Otros proyectos
 
-[Probar la demo](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/) · [Leer la ficha](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/simulador-suscripcion.md)
+- **[Simulador de suscripción](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/).** Una demo con datos ficticios. Cambia de Base a Estrés en *Planta Aurora*: el costo estimado pasa de estar por debajo de la prima a superarla. [Cómo funciona](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/simulador-suscripcion.md).
+- **[Segmentación de clientes](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/segmentacion-clientes.md).** Comparé dos y cuatro grupos. Dos separaban mejor a los clientes según la métrica; cuatro me daban más detalle para proponer a quién fidelizar y a quién reactivar.
+- **[Pronóstico de temperatura en Bogotá](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/pronostico-bogota.md).** En un ejercicio de la maestría, el modelo más sencillo ganó al mirar solo 2012. Cuando amplié la prueba a diez años, cambió la conclusión.
 
-### Segmentación de clientes minoristas
-En un caso académico con **4.327 clientes**, el **16,4 %** concentró el **64,4 % del valor de compra** de la muestra. Comparé dos y cuatro segmentos para decidir qué agrupación permitía proponer acciones comerciales más concretas.
-
-[Ver el gráfico y el método](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/segmentacion-clientes.md)
-
-### Pronóstico de temperatura mensual en Bogotá
-Un modelo sencillo ganó si solo se miraba 2012. Al ampliar la evaluación a diez años, Holt–Winters redujo cerca de **25 %** el error absoluto medio frente a esa referencia.
-
-[Ver la comparación](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/pronostico-bogota.md)
-
-## Docencia y consultoría
-
-Con **Dr. Excel&BI** combino la práctica de BI con la enseñanza. En una capacitación, me gusta que quien usa el reporte entienda de dónde sale la cifra y pueda actualizarlo sin depender de mí. Trabajo por proyectos en tableros, automatización de reportes y formación en Power BI y Excel.
+Soy ingeniero industrial y actualmente curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
