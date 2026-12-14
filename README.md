@@ -1,19 +1,54 @@
-# Daniel Rubio | Dr. Excel&BI
+# Daniel Rubio | Dr. Excel & BI
 
-Trabajo en inteligencia de negocios y doy clases de Power BI y Excel. En BI hago seguimiento a indicadores y reportes financieros. También automatizo tareas que se repiten, como aprobaciones y avisos. Con **Dr. Excel&BI** doy formación y apoyo proyectos de tableros y automatización.
+**Inteligencia de negocios · Analítica aplicada · Automatización**
 
-Cuando explico una medida, me gusta empezar por una pregunta: **¿qué está contando esa cifra?** Es más fácil entender el DAX después de tener eso claro.
+Soy ingeniero industrial, profesional BI Senior y docente de Power BI y Excel. Trabajo con indicadores financieros y técnicos, desarrollo soluciones de automatización y actualmente curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
 
-## Un ejemplo para probar en Power BI
+Me interesa convertir preguntas de negocio en soluciones que puedan utilizarse y evaluarse, no solamente en reportes. Cuando explico una medida, suelo empezar por una pregunta: **¿qué está contando esa cifra?**
 
-Si en enero compran dos clientes y en febrero también, ¿por qué el total puede mostrar tres? Dejé un ejemplo con cinco filas para probarlo en una matriz. La respuesta depende de qué quieres contar: personas distintas en todo el período o la suma de los recuentos mensuales.
+## Portafolio de proyectos
 
-[Ver el ejercicio, descargar los datos y probar las medidas](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/recursos/power-bi/clientes-unicos.md)
+### 01 · Machine Learning y analítica avanzada
 
-## Otros proyectos
+| Proyecto | Qué investigué | Evidencia |
+|---|---|---|
+| Clasificación del nivel de obesidad | Cuánto aporta el IMC a la clasificación; comparación de tres escenarios y tres algoritmos supervisados. | [Notebook, métricas y gráficas](https://github.com/drexcelcol-pixel/obesity-classification-ml) |
+| Segmentación de clientes RFM | Comparación de dos y cuatro grupos; equilibrio entre separación estadística y utilidad comercial. | [Caso de estudio](proyectos/segmentacion-clientes.md) |
+| Pronóstico de temperatura en Bogotá | Comparación de modelos y sensibilidad de la evaluación al horizonte temporal. | [Caso de estudio](proyectos/pronostico-bogota.md) |
 
-- **[Simulador de suscripción](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/).** Una demo con datos ficticios. Cambia de Base a Estrés en *Planta Aurora*: el costo estimado pasa de estar por debajo de la prima a superarla. [Cómo funciona](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/simulador-suscripcion.md).
-- **[Segmentación de clientes](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/segmentacion-clientes.md).** Comparé dos y cuatro grupos. Dos separaban mejor a los clientes según la métrica; cuatro me daban más detalle para proponer a quién fidelizar y a quién reactivar.
-- **[Pronóstico de temperatura en Bogotá](https://github.com/drexcelcol-pixel/drexcelcol-pixel/blob/main/proyectos/pronostico-bogota.md).** En un ejercicio de la maestría, el modelo más sencillo ganó al mirar solo 2012. Cuando amplié la prueba a diez años, cambió la conclusión.
+**Proyecto destacado: clasificación supervisada**
 
-Soy ingeniero industrial y actualmente curso la Maestría en Analítica Aplicada en la Universidad de La Sabana.
+Gradient Boosting alcanzó un F1 macro de 97,79 % con todas las características, 93,37 % usando solo IMC y 82,78 % sin antropometría. El análisis examina la dependencia de la etiqueta y las limitaciones de generalización; no es un instrumento clínico.
+
+[![Comparación de modelos](https://raw.githubusercontent.com/drexcelcol-pixel/obesity-classification-ml/main/images/model-comparison.png)](https://github.com/drexcelcol-pixel/obesity-classification-ml)
+
+### 02 · Soluciones de negocio y aplicaciones web
+
+**Simulador de suscripción** — demostración con datos ficticios para explorar escenarios de riesgo y resultado técnico. Cambia de Base a Estrés en Planta Aurora y observa cómo el costo estimado supera la prima.
+
+[Probar la aplicación](https://simulador-suscripcion-demo.dr-excelcol.chatgpt.site/) · [Documentación](proyectos/simulador-suscripcion.md)
+
+### 03 · Power BI y formación
+
+**Clientes únicos: por qué el total de una matriz no siempre suma sus filas.** Un ejercicio de cinco registros para entender el contexto de filtro y el recuento distinto en DAX.
+
+[Ver ejercicio, datos y medidas](recursos/power-bi/clientes-unicos.md)
+
+## Herramientas y competencias
+
+| Área | Herramientas |
+|---|---|
+| Inteligencia de negocios | Power BI, DAX, Power Query, Excel |
+| Automatización | Power Apps, Power Automate |
+| Analítica aplicada | Python, pandas, scikit-learn, Jupyter |
+| Datos | SQL, preparación y modelado de datos |
+
+## En desarrollo
+
+Próxima línea de aprendizaje: modelos predictivos de deserción, proyección de primas y segmentación empresarial en riesgos laborales. Son iniciativas propuestas, no modelos productivos publicados.
+
+## Colaboración
+
+Me interesan proyectos de consultoría BI, automatización de procesos, formación y analítica aplicada. Este portafolio reúne ejercicios académicos, recursos didácticos y demostraciones; no contiene información corporativa confidencial.
+
+**Dr. Excel & BI · Bogotá, Colombia**
